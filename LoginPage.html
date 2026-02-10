@@ -1,0 +1,34 @@
+<HTML>
+<Head>
+<title>Login</title>
+<style>
+h1{color:Red}
+</style>
+<script>
+function digital()
+{
+var a=document.getElementById("t1").value;
+var b=document.getElementById("t2").value;
+if (a=="Digital" && b=="123456")
+{
+alert ("Correct details, login successful")
+window.location.href="https://dguniversegroup.com";
+}
+else
+{
+alert ("Incorrect User name or Password.")
+}
+}
+</script>
+</head>
+<body>
+<form method="post">
+<center>
+ <H1> XYZ Page</h1>
+User Name : <Input type="text" id="t1"> <br><br>
+Password : <Input type="password" id="t2"> <br><br>
+<input type="submit" onclick="digital()">
+</center>
+</form>
+</body>
+</HTML>
